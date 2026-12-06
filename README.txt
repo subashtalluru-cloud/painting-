@@ -1,0 +1,7 @@
+LITTLE ARTISTS WEB / IPHONE / IPAD — 1.1.0
+
+Host all files in this directory together on an HTTPS static web server, at a stable URL. Do not upload just index.html. No server-side code, database, Apple account or Xcode is needed. Open the hosted URL in Safari on iPhone or iPad, tap Share (or More > Share), tap Add to Home Screen, enable Open as Web App if shown, then Add. Launch via the Little Artists icon. The first online visit installs the service-worker cache; open the app online once and test offline mode after the cache is ready. No App Store submission. The Android Chrome browser can also install this PWA using Add to Home Screen / Install app.
+
+Artwork and profiles are stored locally in the browser/web app origin. Export JSON backups from Grown-up settings, and restore them after changing device/URL or moving between browser and installed versions. Browser storage can be removed by the operating system or by clearing data. Storage may not be shared between Safari and the standalone home-screen app. English and Telugu voice availability depends on installed device voices. Export PNG uses 1400 × 990 and printing uses A3 proportions; iOS download/print handling varies. No cloud storage or account.
+
+Included: 850 colouring pages (170 base subjects with 5 level variations), original drawing tools and modes, profiles, local storage, export, stickers and stars. The app icon and safe-area styling were adjusted for Apple devices. This package has not been tested on physical iPhone/iPad devices. JavaScript syntax checks passed.
